@@ -1,0 +1,101 @@
+category,experiment,evaluation_split,metric,value,notes
+Segmentation,U-Net segmentation,Validation,mean_dice,0.9409614006741788,Validation only; not held-out test performance.
+Segmentation,U-Net segmentation,Validation,mean_iou,0.890757079195134,Validation only; not held-out test performance.
+Segmentation,U-Net segmentation,Validation,mean_dice,0.6979779152265964,Validation only; not held-out test performance.
+Segmentation,U-Net segmentation,Validation,mean_iou,0.5829827483694049,Validation only; not held-out test performance.
+Segmentation,U-Net — optic_disc,Validation,mean_dice,0.9409614006741788,Validation only; cup segmentation was less reliable.
+Segmentation,U-Net — optic_disc,Validation,mean_iou,0.890757079195134,Validation only; cup segmentation was less reliable.
+Segmentation,U-Net — optic_cup,Validation,mean_dice,0.6979779152265964,Validation only; cup segmentation was less reliable.
+Segmentation,U-Net — optic_cup,Validation,mean_iou,0.5829827483694049,Validation only; cup segmentation was less reliable.
+Classification,Logistic Regression threshold 0.48,Held-out RIM-ONE DL test,accuracy,0.8390804597701149,Previously examined test partition; threshold provenance must be disclosed.
+Classification,Logistic Regression threshold 0.48,Held-out RIM-ONE DL test,precision,0.7,Previously examined test partition; threshold provenance must be disclosed.
+Classification,Logistic Regression threshold 0.48,Held-out RIM-ONE DL test,sensitivity,0.875,Previously examined test partition; threshold provenance must be disclosed.
+Classification,Logistic Regression threshold 0.48,Held-out RIM-ONE DL test,specificity,0.8220338983050848,Previously examined test partition; threshold provenance must be disclosed.
+Classification,Logistic Regression threshold 0.48,Held-out RIM-ONE DL test,balanced_accuracy,0.8485169491525424,Previously examined test partition; threshold provenance must be disclosed.
+Classification,Logistic Regression threshold 0.48,Held-out RIM-ONE DL test,roc_auc,0.9275121065375302,Previously examined test partition; threshold provenance must be disclosed.
+Classification,Baseline models — Logistic Regression,5-fold cross-validation,accuracy,0.9067524115755627,Cross-validation results; not directly comparable to held-out test results.
+Classification,Baseline models — Logistic Regression,5-fold cross-validation,precision,0.848,Cross-validation results; not directly comparable to held-out test results.
+Classification,Baseline models — Logistic Regression,5-fold cross-validation,f1,0.8796680497925311,Cross-validation results; not directly comparable to held-out test results.
+Classification,Baseline models — Logistic Regression,5-fold cross-validation,roc_auc,0.9732979664014146,Cross-validation results; not directly comparable to held-out test results.
+Classification,Baseline models — Random Forest,5-fold cross-validation,accuracy,0.9163987138263664,Cross-validation results; not directly comparable to held-out test results.
+Classification,Baseline models — Random Forest,5-fold cross-validation,precision,0.8688524590163934,Cross-validation results; not directly comparable to held-out test results.
+Classification,Baseline models — Random Forest,5-fold cross-validation,f1,0.8907563025210085,Cross-validation results; not directly comparable to held-out test results.
+Classification,Baseline models — Random Forest,5-fold cross-validation,roc_auc,0.963262599469496,Cross-validation results; not directly comparable to held-out test results.
+Clinical monotonicity,XGBoost constraint comparison — XGBoost_unconstrained,Held-out RIM-ONE DL test,accuracy,0.8390804597701149,Exploratory comparison on one dataset; no external validation.
+Clinical monotonicity,XGBoost constraint comparison — XGBoost_unconstrained,Held-out RIM-ONE DL test,precision,0.7258064516129032,Exploratory comparison on one dataset; no external validation.
+Clinical monotonicity,XGBoost constraint comparison — XGBoost_unconstrained,Held-out RIM-ONE DL test,sensitivity,0.8035714285714286,Exploratory comparison on one dataset; no external validation.
+Clinical monotonicity,XGBoost constraint comparison — XGBoost_unconstrained,Held-out RIM-ONE DL test,specificity,0.8559322033898306,Exploratory comparison on one dataset; no external validation.
+Clinical monotonicity,XGBoost constraint comparison — XGBoost_unconstrained,Held-out RIM-ONE DL test,f1,0.7627118644067796,Exploratory comparison on one dataset; no external validation.
+Clinical monotonicity,XGBoost constraint comparison — XGBoost_unconstrained,Held-out RIM-ONE DL test,roc_auc,0.9252421307506052,Exploratory comparison on one dataset; no external validation.
+Clinical monotonicity,XGBoost constraint comparison — XGBoost_unconstrained,Held-out RIM-ONE DL test,TN,101.0,Exploratory comparison on one dataset; no external validation.
+Clinical monotonicity,XGBoost constraint comparison — XGBoost_unconstrained,Held-out RIM-ONE DL test,FP,17.0,Exploratory comparison on one dataset; no external validation.
+Clinical monotonicity,XGBoost constraint comparison — XGBoost_unconstrained,Held-out RIM-ONE DL test,FN,11.0,Exploratory comparison on one dataset; no external validation.
+Clinical monotonicity,XGBoost constraint comparison — XGBoost_unconstrained,Held-out RIM-ONE DL test,TP,45.0,Exploratory comparison on one dataset; no external validation.
+Clinical monotonicity,XGBoost constraint comparison — XGBoost_monotonic,Held-out RIM-ONE DL test,accuracy,0.8505747126436781,Exploratory comparison on one dataset; no external validation.
+Clinical monotonicity,XGBoost constraint comparison — XGBoost_monotonic,Held-out RIM-ONE DL test,precision,0.7419354838709677,Exploratory comparison on one dataset; no external validation.
+Clinical monotonicity,XGBoost constraint comparison — XGBoost_monotonic,Held-out RIM-ONE DL test,sensitivity,0.8214285714285714,Exploratory comparison on one dataset; no external validation.
+Clinical monotonicity,XGBoost constraint comparison — XGBoost_monotonic,Held-out RIM-ONE DL test,specificity,0.864406779661017,Exploratory comparison on one dataset; no external validation.
+Clinical monotonicity,XGBoost constraint comparison — XGBoost_monotonic,Held-out RIM-ONE DL test,f1,0.7796610169491526,Exploratory comparison on one dataset; no external validation.
+Clinical monotonicity,XGBoost constraint comparison — XGBoost_monotonic,Held-out RIM-ONE DL test,roc_auc,0.9259987893462468,Exploratory comparison on one dataset; no external validation.
+Clinical monotonicity,XGBoost constraint comparison — XGBoost_monotonic,Held-out RIM-ONE DL test,TN,102.0,Exploratory comparison on one dataset; no external validation.
+Clinical monotonicity,XGBoost constraint comparison — XGBoost_monotonic,Held-out RIM-ONE DL test,FP,16.0,Exploratory comparison on one dataset; no external validation.
+Clinical monotonicity,XGBoost constraint comparison — XGBoost_monotonic,Held-out RIM-ONE DL test,FN,10.0,Exploratory comparison on one dataset; no external validation.
+Clinical monotonicity,XGBoost constraint comparison — XGBoost_monotonic,Held-out RIM-ONE DL test,TP,46.0,Exploratory comparison on one dataset; no external validation.
+Explanation stability,SHAP and prediction stability — cup_dilate_1,Training-only mask perturbations,mean_shap_cosine_similarity,0.9878418251138144,Synthetic mask perturbations; not external or clinical validation.
+Explanation stability,SHAP and prediction stability — cup_dilate_1,Training-only mask perturbations,median_shap_cosine_similarity,0.999633834435206,Synthetic mask perturbations; not external or clinical validation.
+Explanation stability,SHAP and prediction stability — cup_dilate_1,Training-only mask perturbations,top_feature_change_rate,0.02,Synthetic mask perturbations; not external or clinical validation.
+Explanation stability,SHAP and prediction stability — cup_dilate_1,Training-only mask perturbations,mean_absolute_probability_change,0.026118353076166,Synthetic mask perturbations; not external or clinical validation.
+Explanation stability,SHAP and prediction stability — cup_dilate_1,Training-only mask perturbations,prediction_flip_rate,0.04,Synthetic mask perturbations; not external or clinical validation.
+Explanation stability,SHAP and prediction stability — cup_dilate_1,Training-only mask perturbations,prediction_flips,2.0,Synthetic mask perturbations; not external or clinical validation.
+Explanation stability,SHAP and prediction stability — cup_dilate_2,Training-only mask perturbations,mean_shap_cosine_similarity,0.9487751072148134,Synthetic mask perturbations; not external or clinical validation.
+Explanation stability,SHAP and prediction stability — cup_dilate_2,Training-only mask perturbations,median_shap_cosine_similarity,0.9987820514093204,Synthetic mask perturbations; not external or clinical validation.
+Explanation stability,SHAP and prediction stability — cup_dilate_2,Training-only mask perturbations,top_feature_change_rate,0.06,Synthetic mask perturbations; not external or clinical validation.
+Explanation stability,SHAP and prediction stability — cup_dilate_2,Training-only mask perturbations,mean_absolute_probability_change,0.0466312657146241,Synthetic mask perturbations; not external or clinical validation.
+Explanation stability,SHAP and prediction stability — cup_dilate_2,Training-only mask perturbations,prediction_flip_rate,0.06,Synthetic mask perturbations; not external or clinical validation.
+Explanation stability,SHAP and prediction stability — cup_dilate_2,Training-only mask perturbations,prediction_flips,3.0,Synthetic mask perturbations; not external or clinical validation.
+Explanation stability,SHAP and prediction stability — cup_erode_1,Training-only mask perturbations,mean_shap_cosine_similarity,0.9935864591754044,Synthetic mask perturbations; not external or clinical validation.
+Explanation stability,SHAP and prediction stability — cup_erode_1,Training-only mask perturbations,median_shap_cosine_similarity,0.9998685188790468,Synthetic mask perturbations; not external or clinical validation.
+Explanation stability,SHAP and prediction stability — cup_erode_1,Training-only mask perturbations,top_feature_change_rate,0.02,Synthetic mask perturbations; not external or clinical validation.
+Explanation stability,SHAP and prediction stability — cup_erode_1,Training-only mask perturbations,mean_absolute_probability_change,0.0171949311953837,Synthetic mask perturbations; not external or clinical validation.
+Explanation stability,SHAP and prediction stability — cup_erode_1,Training-only mask perturbations,prediction_flip_rate,0.02,Synthetic mask perturbations; not external or clinical validation.
+Explanation stability,SHAP and prediction stability — cup_erode_1,Training-only mask perturbations,prediction_flips,1.0,Synthetic mask perturbations; not external or clinical validation.
+Explanation stability,SHAP and prediction stability — cup_erode_2,Training-only mask perturbations,mean_shap_cosine_similarity,0.9775138806371696,Synthetic mask perturbations; not external or clinical validation.
+Explanation stability,SHAP and prediction stability — cup_erode_2,Training-only mask perturbations,median_shap_cosine_similarity,0.9988308725915782,Synthetic mask perturbations; not external or clinical validation.
+Explanation stability,SHAP and prediction stability — cup_erode_2,Training-only mask perturbations,top_feature_change_rate,0.04,Synthetic mask perturbations; not external or clinical validation.
+Explanation stability,SHAP and prediction stability — cup_erode_2,Training-only mask perturbations,mean_absolute_probability_change,0.0349079045996776,Synthetic mask perturbations; not external or clinical validation.
+Explanation stability,SHAP and prediction stability — cup_erode_2,Training-only mask perturbations,prediction_flip_rate,0.04,Synthetic mask perturbations; not external or clinical validation.
+Explanation stability,SHAP and prediction stability — cup_erode_2,Training-only mask perturbations,prediction_flips,2.0,Synthetic mask perturbations; not external or clinical validation.
+Conformal prediction,Split-conformal classification,Held-out RIM-ONE DL test,alpha,0.1,Nominal alpha=0.10; observed coverage was below 90%; exploratory evaluation.
+Conformal prediction,Split-conformal classification,Held-out RIM-ONE DL test,calibration_n,63.0,Nominal alpha=0.10; observed coverage was below 90%; exploratory evaluation.
+Conformal prediction,Split-conformal classification,Held-out RIM-ONE DL test,test_n,174.0,Nominal alpha=0.10; observed coverage was below 90%; exploratory evaluation.
+Conformal prediction,Split-conformal classification,Held-out RIM-ONE DL test,calibration_quantile,0.3820324416993511,Nominal alpha=0.10; observed coverage was below 90%; exploratory evaluation.
+Conformal prediction,Split-conformal classification,Held-out RIM-ONE DL test,empirical_test_coverage,0.8045977011494253,Nominal alpha=0.10; observed coverage was below 90%; exploratory evaluation.
+Conformal prediction,Split-conformal classification,Held-out RIM-ONE DL test,single_prediction_count,159.0,Nominal alpha=0.10; observed coverage was below 90%; exploratory evaluation.
+Conformal prediction,Split-conformal classification,Held-out RIM-ONE DL test,single_prediction_coverage,0.913793103448276,Nominal alpha=0.10; observed coverage was below 90%; exploratory evaluation.
+Conformal prediction,Split-conformal classification,Held-out RIM-ONE DL test,empty_set_count,15.0,Nominal alpha=0.10; observed coverage was below 90%; exploratory evaluation.
+Conformal prediction,Split-conformal classification,Held-out RIM-ONE DL test,ambiguous_set_count,0.0,Nominal alpha=0.10; observed coverage was below 90%; exploratory evaluation.
+Conformal prediction,Split-conformal classification,Held-out RIM-ONE DL test,selective_accuracy,0.8805031446540881,Nominal alpha=0.10; observed coverage was below 90%; exploratory evaluation.
+Distribution shift,Train-versus-test feature distribution — vertical_cdr,Within RIM-ONE DL,smd_test_minus_train,0.0610725264795962,Within-dataset split comparison; not external-dataset shift validation.
+Distribution shift,Train-versus-test feature distribution — vertical_cdr,Within RIM-ONE DL,ks_statistic,0.1024688620320065,Within-dataset split comparison; not external-dataset shift validation.
+Distribution shift,Train-versus-test feature distribution — vertical_cdr,Within RIM-ONE DL,ks_p_value,0.1760527801151156,Within-dataset split comparison; not external-dataset shift validation.
+Distribution shift,Train-versus-test feature distribution — vertical_cdr,Within RIM-ONE DL,ks_p_holm,0.3292909398370996,Within-dataset split comparison; not external-dataset shift validation.
+Distribution shift,Train-versus-test feature distribution — horizontal_cdr,Within RIM-ONE DL,smd_test_minus_train,0.1756882757728477,Within-dataset split comparison; not external-dataset shift validation.
+Distribution shift,Train-versus-test feature distribution — horizontal_cdr,Within RIM-ONE DL,ks_statistic,0.1217614665336142,Within-dataset split comparison; not external-dataset shift validation.
+Distribution shift,Train-versus-test feature distribution — horizontal_cdr,Within RIM-ONE DL,ks_p_value,0.0658581879674199,Within-dataset split comparison; not external-dataset shift validation.
+Distribution shift,Train-versus-test feature distribution — horizontal_cdr,Within RIM-ONE DL,ks_p_holm,0.3292909398370996,Within-dataset split comparison; not external-dataset shift validation.
+Distribution shift,Train-versus-test feature distribution — disc_fill_ratio,Within RIM-ONE DL,smd_test_minus_train,-0.1846108888193515,Within-dataset split comparison; not external-dataset shift validation.
+Distribution shift,Train-versus-test feature distribution — disc_fill_ratio,Within RIM-ONE DL,ks_statistic,0.1550615367557379,Within-dataset split comparison; not external-dataset shift validation.
+Distribution shift,Train-versus-test feature distribution — disc_fill_ratio,Within RIM-ONE DL,ks_p_value,0.0081199526051462,Within-dataset split comparison; not external-dataset shift validation.
+Distribution shift,Train-versus-test feature distribution — disc_fill_ratio,Within RIM-ONE DL,ks_p_holm,0.0487197156308775,Within-dataset split comparison; not external-dataset shift validation.
+Distribution shift,Train-versus-test feature distribution — cup_fill_ratio,Within RIM-ONE DL,smd_test_minus_train,0.1047494270917468,Within-dataset split comparison; not external-dataset shift validation.
+Distribution shift,Train-versus-test feature distribution — cup_fill_ratio,Within RIM-ONE DL,ks_statistic,0.1195069667738478,Within-dataset split comparison; not external-dataset shift validation.
+Distribution shift,Train-versus-test feature distribution — cup_fill_ratio,Within RIM-ONE DL,ks_p_value,0.0745053756810081,Within-dataset split comparison; not external-dataset shift validation.
+Distribution shift,Train-versus-test feature distribution — cup_fill_ratio,Within RIM-ONE DL,ks_p_holm,0.3292909398370996,Within-dataset split comparison; not external-dataset shift validation.
+Distribution shift,Train-versus-test feature distribution — centroid_offset_x,Within RIM-ONE DL,smd_test_minus_train,0.0907068421913362,Within-dataset split comparison; not external-dataset shift validation.
+Distribution shift,Train-versus-test feature distribution — centroid_offset_x,Within RIM-ONE DL,ks_statistic,0.1127249879883209,Within-dataset split comparison; not external-dataset shift validation.
+Distribution shift,Train-versus-test feature distribution — centroid_offset_x,Within RIM-ONE DL,ks_p_value,0.1066302408002068,Within-dataset split comparison; not external-dataset shift validation.
+Distribution shift,Train-versus-test feature distribution — centroid_offset_x,Within RIM-ONE DL,ks_p_holm,0.3292909398370996,Within-dataset split comparison; not external-dataset shift validation.
+Distribution shift,Train-versus-test feature distribution — centroid_offset_y,Within RIM-ONE DL,smd_test_minus_train,0.0489868412684454,Within-dataset split comparison; not external-dataset shift validation.
+Distribution shift,Train-versus-test feature distribution — centroid_offset_y,Within RIM-ONE DL,ks_statistic,0.1186199504749233,Within-dataset split comparison; not external-dataset shift validation.
+Distribution shift,Train-versus-test feature distribution — centroid_offset_y,Within RIM-ONE DL,ks_p_value,0.0781550941539019,Within-dataset split comparison; not external-dataset shift validation.
+Distribution shift,Train-versus-test feature distribution — centroid_offset_y,Within RIM-ONE DL,ks_p_holm,0.3292909398370996,Within-dataset split comparison; not external-dataset shift validation.

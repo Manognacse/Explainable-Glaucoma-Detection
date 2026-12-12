@@ -1,0 +1,2 @@
+alpha,calibration_n,test_n,calibration_quantile,empirical_test_coverage,single_prediction_count,single_prediction_coverage,empty_set_count,ambiguous_set_count,selective_accuracy
+0.1,63,174,0.38203244169935113,0.8045977011494253,159,0.9137931034482759,15,0,0.8805031446540881

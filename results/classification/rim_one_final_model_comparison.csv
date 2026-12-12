@@ -1,0 +1,10 @@
+Metric,Unconstrained XGBoost,Monotonic XGBoost
+Test images,174,174
+Accuracy,0.8391,0.8506
+ROC-AUC,0.9252,0.926
+Precision,0.7258,0.7419
+Sensitivity,0.8036,0.8214
+Specificity,0.8559,0.8644
+F1-score,0.7627,0.7797
+Images with at least one perturbation-induced prediction flip,20/174 (11.49%),14/174 (8.05%)
+Mean probability change under perturbations,0.036549,0.028196

@@ -1,0 +1,7 @@
+comparison,metric,images,mean_paired_difference,ci95_lower,ci95_upper,images_with_positive_difference,images_with_negative_difference,images_tied
+cup_erode_2 minus cup_erode_1,shap_cosine_similarity,174,-0.03281862071755098,-0.05834814554866817,-0.01267726609989659,27,115,32
+cup_erode_2 minus cup_erode_1,mean_absolute_shap_change,174,0.04017781461122612,0.027020832058553632,0.05422973936438569,116,26,32
+cup_erode_2 minus cup_erode_1,absolute_probability_change,174,0.020036794824643475,0.009581162857397562,0.03252810101585474,99,27,48
+cup_dilate_2 minus cup_dilate_1,shap_cosine_similarity,174,-0.0287575379379545,-0.05454400547361344,-0.008920003101757399,31,121,22
+cup_dilate_2 minus cup_dilate_1,mean_absolute_shap_change,174,0.050456174739046955,0.038092645724318926,0.06431869412251212,132,20,22
+cup_dilate_2 minus cup_dilate_1,absolute_probability_change,174,0.019096548206055126,0.010104137835100866,0.030155883749864,122,15,37

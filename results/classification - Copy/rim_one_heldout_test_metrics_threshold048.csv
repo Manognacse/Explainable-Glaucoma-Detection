@@ -1,0 +1,2 @@
+threshold,test_images,accuracy,precision,sensitivity,specificity,balanced_accuracy,f1_score,roc_auc,true_negatives,false_positives,false_negatives,true_positives
+0.48,174,0.8390804597701149,0.7,0.875,0.8220338983050848,0.8485169491525424,0.7777777777777778,0.9275121065375302,97,21,7,49

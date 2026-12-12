@@ -1,0 +1,17 @@
+Artifact,Filename,Status,Size (KB),Path
+Dataset manifest,rim_one_manifest.csv,AVAILABLE,195.8,/content/drive/MyDrive/glaucoma_research/rim_one_manifest.csv
+Geometric features,rim_one_geometric_features.csv,AVAILABLE,100.37,/content/drive/MyDrive/glaucoma_research/rim_one_geometric_features.csv
+Baseline CV results,baseline_cv_results.csv,AVAILABLE,0.26,/content/drive/MyDrive/glaucoma_research/baseline_cv_results.csv
+Main model results,ieee_model_results_summary.csv,AVAILABLE,0.93,/content/drive/MyDrive/glaucoma_research/ieee_model_results_summary.csv
+Paper results table,ieee_model_results_paper_table.csv,AVAILABLE,0.65,/content/drive/MyDrive/glaucoma_research/ieee_model_results_paper_table.csv
+Nested CV predictions,nested_cv_predictions.csv,AVAILABLE,11.51,/content/drive/MyDrive/glaucoma_research/nested_cv_predictions.csv
+Held-out predictions,rim_one_heldout_test_predictions_threshold048.csv,AVAILABLE,6.48,/content/drive/MyDrive/glaucoma_research/rim_one_heldout_test_predictions_threshold048.csv
+Held-out metrics,rim_one_heldout_test_metrics_threshold048.csv,AVAILABLE,0.28,/content/drive/MyDrive/glaucoma_research/rim_one_heldout_test_metrics_threshold048.csv
+Held-out confidence intervals,rim_one_heldout_confidence_intervals.csv,AVAILABLE,0.38,/content/drive/MyDrive/glaucoma_research/rim_one_heldout_confidence_intervals.csv
+Prediction stability,rim_one_corrected_prediction_stability.csv,AVAILABLE,39.47,/content/drive/MyDrive/glaucoma_research/rim_one_corrected_prediction_stability.csv
+SHAP stability summary,rim_one_corrected_shap_stability_summary.csv,AVAILABLE,0.41,/content/drive/MyDrive/glaucoma_research/rim_one_corrected_shap_stability_summary.csv
+Feature stability summary,rim_one_feature_stability_summary.csv,AVAILABLE,1.63,/content/drive/MyDrive/glaucoma_research/rim_one_feature_stability_summary.csv
+Dataset-shift statistics,rim_one_dataset_shift_statistics_reproduced.csv,AVAILABLE,1.18,/content/drive/MyDrive/glaucoma_research/rim_one_dataset_shift_statistics_reproduced.csv
+Class-conditional CDR figure,ieee_class_conditional_cdr_distributions.pdf,AVAILABLE,18.23,/content/drive/MyDrive/glaucoma_research/ieee_class_conditional_cdr_distributions.pdf
+Prediction stability figure,ieee_prediction_stability_linear_final.pdf,AVAILABLE,26.2,/content/drive/MyDrive/glaucoma_research/ieee_prediction_stability_linear_final.pdf
+Feature perturbation figure,ieee_feature_perturbation_sensitivity.pdf,AVAILABLE,18.35,/content/drive/MyDrive/glaucoma_research/ieee_feature_perturbation_sensitivity.pdf

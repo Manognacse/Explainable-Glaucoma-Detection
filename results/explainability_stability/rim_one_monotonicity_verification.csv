@@ -1,0 +1,4 @@
+feature,tested_rows,adjacent_probability_comparisons,decreasing_probability_steps,largest_observed_decrease,passed_empirical_check
+vertical_cdr,100,5000,0,0.0,True
+horizontal_cdr,100,5000,0,0.0,True
+area_ratio,100,5000,0,0.0,True

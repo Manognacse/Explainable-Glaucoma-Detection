@@ -1,0 +1,7 @@
+feature,standardized_coefficient,absolute_coefficient,direction
+vertical_cdr,2.403951407419852,2.403951407419852,Increases predicted glaucoma odds
+disc_fill_ratio,0.5380178418276454,0.5380178418276454,Increases predicted glaucoma odds
+cup_fill_ratio,0.5274904737162066,0.5274904737162066,Increases predicted glaucoma odds
+horizontal_cdr,0.0863012017962617,0.0863012017962617,Increases predicted glaucoma odds
+centroid_offset_y,0.0855553794710739,0.0855553794710739,Increases predicted glaucoma odds
+centroid_offset_x,-0.053980331033262045,0.053980331033262045,Decreases predicted glaucoma odds

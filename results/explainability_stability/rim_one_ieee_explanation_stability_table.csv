@@ -1,0 +1,5 @@
+perturbation,comparisons,mean_shap_cosine_similarity,median_shap_cosine_similarity,top_feature_change_rate,mean_absolute_probability_change,prediction_flip_rate,prediction_flips
+cup_dilate_1,50,0.9878,0.9996,0.02,0.0261,0.04,2
+cup_dilate_2,50,0.9488,0.9988,0.06,0.0466,0.06,3
+cup_erode_1,50,0.9936,0.9999,0.02,0.0172,0.02,1
+cup_erode_2,50,0.9775,0.9988,0.04,0.0349,0.04,2
